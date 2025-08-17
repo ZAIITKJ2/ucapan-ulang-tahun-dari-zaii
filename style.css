@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad0c4, #fbc2eb, #a6c1ee);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  overflow-x: hidden;
+  color: #333;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.header {
+  text-align: center;
+  padding: 2em;
+  background: rgba(255,255,255,0.7);
+  border-radius: 20px;
+  margin: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  animation: zoomIn 1s ease;
+}
+
+.header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3em;
+  color: #ff4081;
+}
+
+.header p {
+  font-size: 1.2em;
+  margin-top: .5em;
+  color: #444;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+.birthday-section {
+  background: white;
+  border-radius: 25px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  animation: fadeInUp 1s ease;
+  transition: transform 0.3s;
+}
+
+.birthday-section:hover {
+  transform: translateY(-5px);
+}
+
+.hidden {
+  display: none;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2em;
+  color: #ff4081;
+  margin-bottom: 15px;
+}
+
+.text-highlight {
+  color: #e91e63;
+  font-weight: bold;
+}
+
+.bullet-list {
+  list-style: "🎈 ";
+  padding-left: 20px;
+}
+
+.section-button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #ff4081, #f50057);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.section-button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(45deg, #f50057, #ff1744);
+}
+
+.whatsapp-button {
+  display: block;
+  text-align: center;
+  margin: 20px auto;
+  padding: 12px 25px;
+  background: #25D366;
+  color: white;
+  border-radius: 12px;
+  font-size: 1.2em;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+  background: #128C7E;
+  transform: scale(1.1);
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  background: rgba(255,255,255,0.5);
+  border-top: 2px solid #ff80ab;
+  font-size: 0.9em;
+}
+
+.floating-icons {
+  position: absolute;
+  font-size: 2.2em;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-25px); }
+}
+
+@keyframes fadeInUp {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes zoomIn {
+  from {transform: scale(0.9); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+canvas#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
